@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serwer monitoring app</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header class="card" id="runtime"></header>
+    <div class="card" id="cpu">
+        <h class="title"></h>
+        <canvas id = "cpu_usage"></canvas>
+        <div>
+            <p></p>
+        </div>
+    </div>
+    <div class="card" id="gpu">
+        <h class="title"></h>
+        <canvas id = "gpu_usage"></canvas>
+        <canvas id = "gpu_temp"></canvas>
+    </div>
+    <div class="card" id="ram">
+        <h class="title"></h>
+        <canvas id = "cpu_usage"></canvas>
+        <p></p>
+    </div>
+    <div class="card" id="disk">
+        <h class="title"></h>
+    </div>
+    <script src="src/main.js"></script>
+</body>
+</html>

@@ -58,7 +58,7 @@ def ram_data():
   data = psutil.virtual_memory()
   return {
     "TOTAL" : bytes_to_gb(data.total),
-    "AVAILABLE" : bytes_to_gb(data.available),
+    "AVAILABLE" : bytes_to_gb(data.used),
     "PERCENT" : data.percent
   }
 
